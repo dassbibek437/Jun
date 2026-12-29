@@ -19,6 +19,7 @@ All notable JUN changes are recorded here.
 - Versioned SQLite schema for memories and conversation history.
 - Persistent approved-memory CRUD, search, and credential-like content rejection.
 - Separate persistent conversation history with ordered model-context export.
+- Harden credential validation for quoted JSON-style fields.
 - Permission-controlled path boundaries, destructive confirmation, and command allowlists.
 - Safe bounded file creation, reading, search, and confirmed overwrite/delete.
 - Allowlisted application launching and validated browser URL opening.

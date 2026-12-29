@@ -34,7 +34,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 6 | 3 | Implement safe file management | PUSHED | `b2ead1bd5adf6cf3ca9cb214902ab8374f25ff27` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 4 | Add safe file management tests | PUSHED | `fcbd3d9c25bb1fc967759638381e77bb5c69b05f` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 5 | Implement application and website launcher | PUSHED | `24ddb4712cc083d6138b8c2e73560ee9ad1a1492` | Verified on `origin/arena/9b43c752-jun` |
-| 6 | 6 | Add application launcher tests | TESTED | pending | pending |
+| 6 | 6 | Add application launcher tests | PUSHED | `ecd7b72f173563b3d425f8af1345ff8395c6a83c` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 7 | Implement system resource monitor | NOT STARTED | — | — |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |

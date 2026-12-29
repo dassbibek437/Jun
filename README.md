@@ -59,6 +59,8 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.automation.application_launcher.ApplicationLauncher` launches only configured application aliases with `shell=False` and opens validated HTTP(S) URLs. Unknown aliases, shell operators, and unsafe URL schemes are rejected.
 
+`jun.automation.system_monitor.SystemMonitor` reports real CPU, memory, disk, and optional top-process snapshots. `psutil` is used when installed; standard-library fallbacks report unavailable metrics as `None` instead of fabricating values.
+
 ## Terminal conversation
 
 Start a real streaming conversation with `python -m jun.main --chat` after installing Ollama and the configured model. Type `exit` to quit or `/clear` to reset context. This uses the same assistant core as the desktop interface will use.

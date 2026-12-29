@@ -22,3 +22,4 @@ All notable JUN changes are recorded here.
 - Permission-controlled path boundaries, destructive confirmation, and command allowlists.
 - Safe bounded file creation, reading, search, and confirmed overwrite/delete.
 - Allowlisted application launching and validated browser URL opening.
+- Local CPU, memory, disk, and process resource snapshots with safe fallbacks.

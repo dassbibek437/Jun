@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# JUN local runtime state (never commit personal data or credentials)
+config/settings.json
+data/*.sqlite3*
+logs/*.log
+.jun/

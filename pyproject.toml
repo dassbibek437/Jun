@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jun-personal-assistant"
+version = "0.1.0"
+description = "JUN (जुन) — a private, local-first personal AI assistant"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Bibek Kumar Das"}]
+keywords = ["ai-assistant", "local-ai", "ollama", "windows"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: Microsoft :: Windows",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+ui = ["PySide6>=6.6,<7"]
+automation = ["psutil>=5.9"]
+research = ["requests>=2.31"]
+documents = ["pypdf>=4", "python-docx>=1"]
+voice = [
+  "sounddevice>=0.4",
+  "faster-whisper>=1.0",
+  "piper-tts>=1.2",
+]
+
+[project.scripts]
+jun = "jun.main:main"
+
+[tool.setuptools.packages.find]
+include = ["jun*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,23 @@
+# JUN Development Progress
+
+Statuses: NOT STARTED → IN PROGRESS → IMPLEMENTED → TESTED → COMMITTED → PUSHED.
+A task is marked PUSHED only after the remote branch is verified.
+
+## Environment inspection
+
+- Repository: `dassbibek437/Jun`; initial commit `7b7213a22ddfe5c1c3fd46187f1cd61ccadb28d8`.
+- Session branch: `arena/9b43c752-jun`.
+- Development sandbox: Linux x86_64, Python 3.11.2, 2 CPU threads, about 3.8 GiB RAM, about 20 GiB free disk.
+- Target machine requested by user: Windows 11, Intel Core i7, 16 GB RAM, Python 3.13, no NVIDIA CUDA GPU.
+- GitHub authentication is available. The target Windows hardware and Python 3.13 are not available in this sandbox; Windows-specific validation remains explicitly unverified.
+
+## Tasks
+
+| Phase | Part | Task | Status | Commit | Push |
+|---|---:|---|---|---|---|
+| 1 | 1 | Initialize JUN project foundation | TESTED | pending | pending |
+
+## Remaining issues
+
+- No local Ollama server or AI model is installed in the development sandbox.
+- Windows audio, Windows application control, and Python 3.13 compatibility require testing on the target machine.

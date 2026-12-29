@@ -1,2 +1,33 @@
-# Jun
-JUN (जुन) is a free, open-source, locally operated personal AI assistant for Windows 11, featuring conversational AI, voice interaction, persistent memory, PC automation, web research, document processing, and coding assistance. Built with Python and local AI models, with a focus on privacy, security, and zero-cost operation.
+# JUN (जुन)
+
+**Your Personal Intelligence, Always There.**
+
+JUN is a free, open-source, local-first personal AI assistant designed for Windows 11. It uses CPU-compatible local models, persistent local memory, and permission-controlled tools. No paid API or subscription is required.
+
+> **Development status:** foundation only. The AI, voice, desktop, automation, research, document, and reminder features are being implemented in independently tested parts. This checkout has not yet been validated on Windows 11.
+
+## Repository
+
+- Application package: `jun/`
+- Tests: `tests/`
+- Progress and verified task history: `DEVELOPMENT_PROGRESS.md`
+- Installation guide: `INSTALLATION_GUIDE.md` (coming with the delivery part)
+
+## Run the foundation tests
+
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -e .[dev]
+pytest
+```
+
+The core package currently has no mandatory third-party runtime dependencies. Optional features declare their own extra dependencies in `pyproject.toml`; see the installation guide as it is added.
+
+## Privacy and safety
+
+JUN is designed to keep conversations and memory on the local machine. It does not store passwords or authentication tokens in conversational memory. Destructive file operations and unrestricted shell execution are intentionally not part of the foundation.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

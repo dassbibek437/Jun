@@ -29,7 +29,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 5 | 5 | Implement conversation history store | PUSHED | `ea16e0640a9219e01490331f2dd4fe144867fe46` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 6 | Add conversation history store tests | PUSHED | `d4fe9d97f5787b6f1ce6ef8d820f06a361f592e9` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 7 | Harden credential validation | PUSHED | `f4fb7166dbde63e50f39bab5d1d203f96b22ec53` | Verified on `origin/arena/9b43c752-jun` |
-| 5 | 8 | Harden quoted credential validation | TESTED | pending | pending |
+| 5 | 8 | Harden quoted credential validation | PUSHED | `ae87e7e6eadfab53827befbd59e08ef5e0fc3660` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 9 | Add quoted credential regression tests | NOT STARTED | — | — |
 | 6 | 1 | Implement automation permission layer | PUSHED | `19348282704572071be114b423ad368ecf22f8d0` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 2 | Add automation permission tests | PUSHED | `8ed04fd49fa8191f0f51504f58409c9a304f1dd4` | Verified on `origin/arena/9b43c752-jun` |

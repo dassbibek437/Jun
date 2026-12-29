@@ -19,7 +19,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 1 | 2 | Implement configuration management | PUSHED | `3015b55b4ba6da68fe362ce8e34cafc70b0ab5a0` | Verified on `origin/arena/9b43c752-jun` |
 | 1 | 3 | Implement logging system | PUSHED | `135c791a598737d950049b7eb57592609e76eae4` | Verified on `origin/arena/9b43c752-jun` |
 | 1 | 4 | Add logging tests | PUSHED | `fb64b89772faed828fd9cd2de1a92dae7acb8822` | Verified on `origin/arena/9b43c752-jun` |
-| 1 | 5 | Implement application startup | TESTED | pending | pending |
+| 1 | 5 | Implement application startup | PUSHED | `893f25a4e395a7bdb5834503b8b6a9370247ddb1` | Verified on `origin/arena/9b43c752-jun` |
 | 1 | 6 | Add application startup tests | NOT STARTED | — | — |
 
 ## Remaining issues

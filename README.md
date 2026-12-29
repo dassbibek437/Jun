@@ -41,6 +41,8 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.core.conversation.ConversationManager` stores multi-turn user/assistant history, keeps a separate system prompt, and trims old turns to a configurable context limit.
 
+`jun.core.assistant.Assistant` combines the model manager and conversation manager. `respond()` returns a complete response; `stream_response()` yields response chunks. A failed or empty model response does not add a partial turn to history.
+
 ## Startup check
 
 Run `python -m jun.main --check` (or `jun --check` after installation) to validate local configuration and initialize the application context without loading an AI model.

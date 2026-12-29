@@ -14,3 +14,4 @@ All notable JUN changes are recorded here.
 - Standard-library Ollama provider with streaming and model discovery.
 - Model discovery, selection, and switching through a provider-independent manager.
 - Bounded multi-turn conversation history with a separate system prompt.
+- Assistant orchestration with complete-turn history and streaming support.

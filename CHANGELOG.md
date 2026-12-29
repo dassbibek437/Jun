@@ -8,3 +8,4 @@ All notable JUN changes are recorded here.
 
 - Initial JUN identity and package foundation.
 - Repository structure and startup smoke test.
+- Validated JSON/environment configuration with atomic, non-secret settings saving.

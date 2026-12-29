@@ -16,6 +16,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | Phase | Part | Task | Status | Commit | Push |
 |---|---:|---|---|---|---|
 | 1 | 1 | Initialize JUN project foundation | PUSHED | `97365979866b536d9e3a32b4b5eeb98f377f4f0c` | Verified on `origin/arena/9b43c752-jun` |
+| 1 | 2 | Implement configuration management | TESTED | pending | pending |
 
 ## Remaining issues
 

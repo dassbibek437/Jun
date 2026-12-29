@@ -24,6 +24,15 @@ pytest
 
 The core package currently has no mandatory third-party runtime dependencies. Optional features declare their own extra dependencies in `pyproject.toml`; see the installation guide as it is added.
 
+## Configuration
+
+Copy `config/settings.example.json` to `config/settings.json` and edit the local values, or use environment variables such as `JUN_MODEL`, `JUN_OLLAMA_HOST`, and `JUN_ALLOWED_ROOTS`. Environment values override the JSON file. The settings file is ignored by Git and cannot contain credential-like fields.
+
+```powershell
+$env:JUN_MODEL = "qwen2.5:1.5b"
+$env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
+```
+
 ## Privacy and safety
 
 JUN is designed to keep conversations and memory on the local machine. It does not store passwords or authentication tokens in conversational memory. Destructive file operations and unrestricted shell execution are intentionally not part of the foundation.

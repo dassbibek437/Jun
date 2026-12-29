@@ -37,6 +37,8 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.ai.providers.OllamaProvider` uses Ollama's `/api/chat` and `/api/tags` endpoints. It supports single and streaming text responses and does not require a paid API. The default model is `qwen2.5:1.5b`; install and start Ollama separately before using a conversation.
 
+`jun.ai.model_manager.ModelManager` discovers installed models and switches the active model without opening multiple inference sessions. Use `select_model(name, require_available=True)` to reject names that are not installed.
+
 ## Startup check
 
 Run `python -m jun.main --check` (or `jun --check` after installation) to validate local configuration and initialize the application context without loading an AI model.

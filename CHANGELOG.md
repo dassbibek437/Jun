@@ -12,3 +12,4 @@ All notable JUN changes are recorded here.
 - Rotating local logging with credential redaction.
 - Application bootstrap and configuration-aware startup checks.
 - Standard-library Ollama provider with streaming and model discovery.
+- Model discovery, selection, and switching through a provider-independent manager.

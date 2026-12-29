@@ -55,6 +55,8 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.automation.permissions.PermissionManager` confines file paths to configured roots, follows symlinks when checking boundaries, requires an affirmative callback for destructive actions, and validates commands against an explicit executable allowlist without invoking a shell.
 
+`jun.automation.file_manager.FileManager` provides bounded UTF-8 reading, folder/document creation, filename search, and confirmation-gated overwrite/delete. Writes use atomic replacement; it does not provide a shell.
+
 ## Terminal conversation
 
 Start a real streaming conversation with `python -m jun.main --chat` after installing Ollama and the configured model. Type `exit` to quit or `/clear` to reset context. This uses the same assistant core as the desktop interface will use.

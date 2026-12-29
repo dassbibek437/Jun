@@ -31,7 +31,9 @@ A task is marked PUSHED only after the remote branch is verified.
 | 5 | 7 | Harden credential validation | PUSHED | `f4fb7166dbde63e50f39bab5d1d203f96b22ec53` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 1 | Implement automation permission layer | PUSHED | `19348282704572071be114b423ad368ecf22f8d0` | Verified on `origin/arena/9b43c752-jun` |
 | 6 | 2 | Add automation permission tests | PUSHED | `8ed04fd49fa8191f0f51504f58409c9a304f1dd4` | Verified on `origin/arena/9b43c752-jun` |
-| 6 | 3 | Implement safe file management | NOT STARTED | — | — |
+| 6 | 3 | Implement safe file management | TESTED | pending | pending |
+| 6 | 4 | Add safe file management tests | NOT STARTED | — | — |
+| 6 | 5 | Implement application and website launcher | NOT STARTED | — | — |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |

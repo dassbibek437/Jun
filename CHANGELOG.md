@@ -20,3 +20,4 @@ All notable JUN changes are recorded here.
 - Persistent approved-memory CRUD, search, and credential-like content rejection.
 - Separate persistent conversation history with ordered model-context export.
 - Permission-controlled path boundaries, destructive confirmation, and command allowlists.
+- Safe bounded file creation, reading, search, and confirmed overwrite/delete.

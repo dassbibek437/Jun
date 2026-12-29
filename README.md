@@ -33,6 +33,10 @@ $env:JUN_MODEL = "qwen2.5:1.5b"
 $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 ```
 
+## Logging
+
+`jun.core.logging.configure_logging()` configures JUN's logger with optional rotating local files. Log messages redact common password, token, API-key, and authorization values before they are written.
+
 ## Privacy and safety
 
 JUN is designed to keep conversations and memory on the local machine. It does not store passwords or authentication tokens in conversational memory. Destructive file operations and unrestricted shell execution are intentionally not part of the foundation.

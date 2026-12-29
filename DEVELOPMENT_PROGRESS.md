@@ -17,6 +17,8 @@ A task is marked PUSHED only after the remote branch is verified.
 |---|---:|---|---|---|---|
 | 1 | 1 | Initialize JUN project foundation | PUSHED | `97365979866b536d9e3a32b4b5eeb98f377f4f0c` | Verified on `origin/arena/9b43c752-jun` |
 | 1 | 2 | Implement configuration management | PUSHED | `3015b55b4ba6da68fe362ce8e34cafc70b0ab5a0` | Verified on `origin/arena/9b43c752-jun` |
+| 1 | 3 | Implement logging system | TESTED | pending | pending |
+| 1 | 4 | Add logging tests | NOT STARTED | — | — |
 
 ## Remaining issues
 

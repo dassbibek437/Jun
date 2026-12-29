@@ -27,7 +27,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 4 | Add model management tests | PUSHED | `6d3d6758ca5e4061228adb52e5326d1a2bf9cc11` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 5 | Implement conversation context | PUSHED | `9f78e36c65429fd49a8a98b6c69d9f88a9da388a` | Verified on `origin/arena/9b43c752-jun` |
-| 2 | 6 | Add conversation context tests | TESTED | pending | pending |
+| 2 | 6 | Add conversation context tests | PUSHED | `eba36d1b3492cdf4a7cb12f9a71fa712b93c61a3` | Verified on `origin/arena/9b43c752-jun` |
 
 ## Remaining issues
 

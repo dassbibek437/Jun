@@ -43,6 +43,10 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.core.assistant.Assistant` combines the model manager and conversation manager. `respond()` returns a complete response; `stream_response()` yields response chunks. A failed or empty model response does not add a partial turn to history.
 
+## Local memory schema
+
+`jun.memory.database.MemoryDatabase` initializes a versioned SQLite database for long-term memories and separate conversation history. It uses transactions, foreign keys, and WAL mode; personal data stays in the configured local data directory.
+
 ## Terminal conversation
 
 Start a real streaming conversation with `python -m jun.main --chat` after installing Ollama and the configured model. Type `exit` to quit or `/clear` to reset context. This uses the same assistant core as the desktop interface will use.

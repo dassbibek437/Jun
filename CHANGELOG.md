@@ -18,3 +18,4 @@ All notable JUN changes are recorded here.
 - Interactive terminal chat through `python -m jun.main --chat`.
 - Versioned SQLite schema for memories and conversation history.
 - Persistent approved-memory CRUD, search, and credential-like content rejection.
+- Separate persistent conversation history with ordered model-context export.

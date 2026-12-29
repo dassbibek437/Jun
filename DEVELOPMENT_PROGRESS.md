@@ -50,7 +50,18 @@ A task is marked PUSHED only after the remote branch is verified.
 | 2 | 9 | Implement terminal text chat | PUSHED | `e216efd58a635e77ec7b4a99629ca42dd9dd3d12` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 10 | Add terminal chat tests | PUSHED | `587d629c38e8f4bebdbab348535c4611a93fa95f` | Verified on `origin/arena/9b43c752-jun` |
 
+## Integration review — 2026-12-29
+
+- Reviewed the complete committed diff from `main` through `1191b777a2294cbbfa464f12c2fcc75e114f3357`; the initial commit and original history were preserved.
+- Verified GitHub identity `dassbibek437` (ID `155802660`) against the configured noreply email. No identity change was needed. Existing Arena bot co-author trailers were left intact.
+- Clean-archive validation passed: 68 tests with pytest, 68 tests with unittest, `compileall`, and `git diff --check`.
+- Security review found quoted JSON-style credential fields could bypass validation. Fixed in `ae87e7e6eadfab53827befbd59e08ef5e0fc3660` with regression coverage in `552c8a5d67fc4c304eade3ec93337708c2deff7a`.
+- Draft PR #1 was opened for review: https://github.com/dassbibek437/Jun/pull/1. It was not merged. Direct `main` push/merge was not performed because this session is restricted to `arena/9b43c752-jun`.
+- Remote `main` remains at initial commit `7b7213a22ddfe5c1c3fd46187f1cd61ccadb28d8`.
+- Uncommitted desktop files were excluded from the review and PR. Desktop runtime verification remains blocked by missing `libGL.so.1` in the Linux sandbox.
+
 ## Remaining issues
 
 - No local Ollama server or AI model is installed in the development sandbox.
 - Windows audio, Windows application control, and Python 3.13 compatibility require testing on the target machine.
+- Desktop runtime verification is blocked by missing `libGL.so.1`; Debian repositories are unreachable from the sandbox.

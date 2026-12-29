@@ -25,7 +25,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |
-| 2 | 4 | Add model management tests | TESTED | pending | pending |
+| 2 | 4 | Add model management tests | PUSHED | `6d3d6758ca5e4061228adb52e5326d1a2bf9cc11` | Verified on `origin/arena/9b43c752-jun` |
 
 ## Remaining issues
 

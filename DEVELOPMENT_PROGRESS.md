@@ -23,7 +23,7 @@ A task is marked PUSHED only after the remote branch is verified.
 | 1 | 6 | Add application startup tests | PUSHED | `48ccd69630b8de32fd1747dcba7b88dc4263238e` | Verified on `origin/arena/9b43c752-jun` |
 | 1 | 7 | Create initial desktop interface | NOT STARTED | — | — |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
-| 2 | 2 | Add Ollama provider tests | TESTED | pending | pending |
+| 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 
 ## Remaining issues
 

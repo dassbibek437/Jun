@@ -47,6 +47,8 @@ $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 
 `jun.memory.database.MemoryDatabase` initializes a versioned SQLite database for long-term memories and separate conversation history. It uses transactions, foreign keys, and WAL mode; personal data stays in the configured local data directory.
 
+`jun.memory.memory_manager.MemoryManager` provides approved-memory create, update, list, search, and delete operations. It rejects obvious password, token, and credential content before storing it. Deletion controls should be exposed with confirmation in the UI.
+
 ## Terminal conversation
 
 Start a real streaming conversation with `python -m jun.main --chat` after installing Ollama and the configured model. Type `exit` to quit or `/clear` to reset context. This uses the same assistant core as the desktop interface will use.

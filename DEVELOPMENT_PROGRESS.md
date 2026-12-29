@@ -24,7 +24,9 @@ A task is marked PUSHED only after the remote branch is verified.
 | 1 | 7 | Create initial desktop interface | IN PROGRESS | — | — |
 | 5 | 1 | Implement SQLite memory schema | PUSHED | `fedaf1d0befcc5f948f8dd99e767f67afa6ed4b7` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 2 | Add SQLite schema tests | PUSHED | `c2f25fcc5ba4396dc5bf4b5224cab6ab1ed5bcbf` | Verified on `origin/arena/9b43c752-jun` |
-| 5 | 3 | Implement persistent memory manager | NOT STARTED | — | — |
+| 5 | 3 | Implement persistent memory manager | TESTED | pending | pending |
+| 5 | 4 | Add persistent memory manager tests | NOT STARTED | — | — |
+| 5 | 5 | Implement conversation history store | NOT STARTED | — | — |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |

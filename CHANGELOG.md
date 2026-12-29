@@ -17,3 +17,4 @@ All notable JUN changes are recorded here.
 - Assistant orchestration with complete-turn history and streaming support.
 - Interactive terminal chat through `python -m jun.main --chat`.
 - Versioned SQLite schema for memories and conversation history.
+- Persistent approved-memory CRUD, search, and credential-like content rejection.

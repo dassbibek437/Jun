@@ -21,3 +21,4 @@ All notable JUN changes are recorded here.
 - Separate persistent conversation history with ordered model-context export.
 - Permission-controlled path boundaries, destructive confirmation, and command allowlists.
 - Safe bounded file creation, reading, search, and confirmed overwrite/delete.
+- Allowlisted application launching and validated browser URL opening.

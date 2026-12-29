@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import unittest
+from unittest.mock import Mock, patch
 
 from jun import APP_NAME, NEPALI_NAME, TAGLINE, __version__
 from jun.main import main
@@ -14,7 +15,11 @@ class StartupTests(unittest.TestCase):
         self.assertRegex(__version__, r"^\d+\.\d+\.\d+$")
 
     def test_command_line_startup_check(self) -> None:
-        self.assertEqual(main(["--check"]), 0)
+        context = Mock()
+        with patch("jun.main.bootstrap", return_value=context) as bootstrap_mock:
+            self.assertEqual(main(["--check"]), 0)
+        bootstrap_mock.assert_called_once_with(console=False, file_logging=False)
+        context.close.assert_called_once_with()
 
 
 if __name__ == "__main__":

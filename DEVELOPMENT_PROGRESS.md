@@ -30,6 +30,8 @@ A task is marked PUSHED only after the remote branch is verified.
 | 2 | 6 | Add conversation context tests | PUSHED | `eba36d1b3492cdf4a7cb12f9a71fa712b93c61a3` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 7 | Implement assistant orchestration | PUSHED | `847968c1c8dbb46673eed8a6851bfbd54e84eec2` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 8 | Add assistant orchestration tests | PUSHED | `b5edc6d381d3229da2398b680ce43e1283566f76` | Verified on `origin/arena/9b43c752-jun` |
+| 2 | 9 | Implement terminal text chat | TESTED | pending | pending |
+| 2 | 10 | Add terminal chat tests | NOT STARTED | — | — |
 
 ## Remaining issues
 

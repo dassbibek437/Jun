@@ -47,6 +47,9 @@ class MemoryManagerTests(unittest.TestCase):
             "api_key: abc123",
             "token: abc123",
             "client_secret: abc123",
+            '"password": "hunter2"',
+            '"api_key": "abc123"',
+            "'token': 'xyz789'",
             "Bearer secret-token",
             "password is hunter2",
         ]

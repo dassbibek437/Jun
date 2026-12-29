@@ -33,6 +33,10 @@ $env:JUN_MODEL = "qwen2.5:1.5b"
 $env:JUN_OLLAMA_HOST = "http://127.0.0.1:11434"
 ```
 
+## Startup check
+
+Run `python -m jun.main --check` (or `jun --check` after installation) to validate local configuration and initialize the application context without loading an AI model.
+
 ## Logging
 
 `jun.core.logging.configure_logging()` configures JUN's logger with optional rotating local files. Log messages redact common password, token, API-key, and authorization values before they are written.

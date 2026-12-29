@@ -10,3 +10,4 @@ All notable JUN changes are recorded here.
 - Repository structure and startup smoke test.
 - Validated JSON/environment configuration with atomic, non-secret settings saving.
 - Rotating local logging with credential redaction.
+- Application bootstrap and configuration-aware startup checks.

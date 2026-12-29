@@ -13,3 +13,4 @@ All notable JUN changes are recorded here.
 - Application bootstrap and configuration-aware startup checks.
 - Standard-library Ollama provider with streaming and model discovery.
 - Model discovery, selection, and switching through a provider-independent manager.
+- Bounded multi-turn conversation history with a separate system prompt.

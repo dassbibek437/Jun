@@ -11,3 +11,4 @@ All notable JUN changes are recorded here.
 - Validated JSON/environment configuration with atomic, non-secret settings saving.
 - Rotating local logging with credential redaction.
 - Application bootstrap and configuration-aware startup checks.
+- Standard-library Ollama provider with streaming and model discovery.

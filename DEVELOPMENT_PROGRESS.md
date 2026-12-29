@@ -27,7 +27,8 @@ A task is marked PUSHED only after the remote branch is verified.
 | 5 | 3 | Implement persistent memory manager | PUSHED | `057f841d11f35ad6ac9a454cf5e0d0ae32cd07be` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 4 | Add persistent memory manager tests | PUSHED | `1f2d831d23610d2b4ba5e409abbd457eed166367` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 5 | Implement conversation history store | PUSHED | `ea16e0640a9219e01490331f2dd4fe144867fe46` | Verified on `origin/arena/9b43c752-jun` |
-| 5 | 6 | Add conversation history store tests | NOT STARTED | — | — |
+| 5 | 6 | Add conversation history store tests | IN PROGRESS | — | — |
+| 5 | 7 | Harden credential validation | TESTED | pending | pending |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |

@@ -42,7 +42,14 @@ class MemoryManagerTests(unittest.TestCase):
             self.manager.search_memories("dark", limit=0)
 
     def test_credentials_are_not_stored(self) -> None:
-        samples = ["password=hunter2", "api_key: abc123", "Bearer secret-token", "password is hunter2"]
+        samples = [
+            "password=hunter2",
+            "api_key: abc123",
+            "token: abc123",
+            "client_secret: abc123",
+            "Bearer secret-token",
+            "password is hunter2",
+        ]
         for content in samples:
             with self.subTest(content=content), self.assertRaises(ValueError):
                 self.manager.add_memory("private", "credential", content)

@@ -12,7 +12,7 @@ from jun.core.config import AppConfig
 from jun.memory.database import MemoryDatabase
 
 _CREDENTIAL_PATTERN = re.compile(
-    r"(?i)(?:\b(?:password|passwd|api[_-]?key|access[_-]?token|refresh[_-]?token|auth[_-]?token|secret)\b\s*(?::|=|\bis\b)\s*\S+|\bBearer\s+[A-Za-z0-9._~+/=-]+)"
+    r"(?i)(?:\b(?:password|passwd|api[_-]?key|access[_-]?token|refresh[_-]?token|auth[_-]?token|token|client[_-]?secret|private[_-]?key|secret|credential)\b\s*(?::|=|\bis\b)\s*\S+|\bBearer\s+[A-Za-z0-9._~+/=-]+)"
 )
 
 

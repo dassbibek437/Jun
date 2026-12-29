@@ -19,3 +19,4 @@ All notable JUN changes are recorded here.
 - Versioned SQLite schema for memories and conversation history.
 - Persistent approved-memory CRUD, search, and credential-like content rejection.
 - Separate persistent conversation history with ordered model-context export.
+- Permission-controlled path boundaries, destructive confirmation, and command allowlists.

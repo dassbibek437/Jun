@@ -29,6 +29,9 @@ A task is marked PUSHED only after the remote branch is verified.
 | 5 | 5 | Implement conversation history store | PUSHED | `ea16e0640a9219e01490331f2dd4fe144867fe46` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 6 | Add conversation history store tests | PUSHED | `d4fe9d97f5787b6f1ce6ef8d820f06a361f592e9` | Verified on `origin/arena/9b43c752-jun` |
 | 5 | 7 | Harden credential validation | PUSHED | `f4fb7166dbde63e50f39bab5d1d203f96b22ec53` | Verified on `origin/arena/9b43c752-jun` |
+| 6 | 1 | Implement automation permission layer | TESTED | pending | pending |
+| 6 | 2 | Add automation permission tests | NOT STARTED | — | — |
+| 6 | 3 | Implement safe file management | NOT STARTED | — | — |
 | 2 | 1 | Integrate Ollama provider | PUSHED | `16dc892953a2119083d84114fa060763934d057f` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 2 | Add Ollama provider tests | PUSHED | `8626cc34d880fe2ac21cbca30516491d512c9087` | Verified on `origin/arena/9b43c752-jun` |
 | 2 | 3 | Implement model management | PUSHED | `3279ffd6fe77c15a4bfd3f0ab2f697a3fa0463fc` | Verified on `origin/arena/9b43c752-jun` |
